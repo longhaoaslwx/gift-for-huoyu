@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-07 06:53:18",
+ "generated_at": "2026-12-08 13:19:48",
  "uid": 2094031249,
  "name": "火羽ひのめ",
  "avatar": "assets/images/avatar.png",
  "avatar2x": "assets/images/avatar@2x.png",
- "total": 2212,
- "with_time": 2212,
+ "total": 2213,
+ "with_time": 2213,
  "with_images": 91,
  "total_images": 146,
  "videos": 124,
- "total_chars": 182486,
+ "total_chars": 182564,
  "avg_chars": 82,
  "translated": 2163,
  "first": 1612165290,
  "first_str": "2021-02-01",
- "last": 1796573262,
- "last_str": "2026-12-07",
- "span_days": 2136,
+ "last": 1796659897,
+ "last_str": "2026-12-08",
+ "span_days": 2137,
  "years": [
   {
    "y": 2021,
@@ -70,13 +70,13 @@
   },
   {
    "y": 2026,
-   "n": 330,
-   "chars": 24374,
-   "like": 324317,
+   "n": 331,
+   "chars": 24452,
+   "like": 327017,
    "imgs": 2,
    "videos": 0,
    "first": 1767282497,
-   "last": 1796573262
+   "last": 1796659897
   }
  ],
  "months": [
@@ -1661,7 +1661,7 @@
    "m": 5,
    "n": 32,
    "chars": 2125,
-   "like": 6260,
+   "like": 6261,
    "imgs": 0,
    "videos": 0,
    "first": 1777565069,
@@ -1711,7 +1711,7 @@
    "m": 7,
    "n": 31,
    "chars": 2493,
-   "like": 6656,
+   "like": 6657,
    "imgs": 2,
    "videos": 0,
    "first": 1782835732,
@@ -1811,7 +1811,7 @@
    "m": 11,
    "n": 31,
    "chars": 2310,
-   "like": 102641,
+   "like": 102713,
    "imgs": 0,
    "videos": 0,
    "first": 1793462818,
@@ -1834,30 +1834,30 @@
    "ym": "2026-12",
    "y": 2026,
    "m": 12,
-   "n": 7,
-   "chars": 617,
-   "like": 14563,
+   "n": 8,
+   "chars": 695,
+   "like": 17189,
    "imgs": 0,
    "videos": 0,
    "first": 1796054874,
-   "last": 1796573262,
-   "mood": 0.5706,
+   "last": 1796659897,
+   "mood": 0.5738,
    "mood_d": {
     "pos": 4.0,
     "neg": 0.0,
     "epos": 0.0,
     "eneg": 0.0,
-    "bang": 8,
-    "score": 2.63,
-    "n": 7,
-    "chars": 595,
-    "conf": 0.5
+    "bang": 9,
+    "score": 2.59,
+    "n": 8,
+    "chars": 670,
+    "conf": 0.53
    },
-   "mood01": 0.1464
+   "mood01": 0.1483
   }
  ],
  "hours": [
-  260,
+  261,
   20,
   16,
   2,
@@ -1884,7 +1884,7 @@
  ],
  "weekdays": [
   320,
-  322,
+  323,
   318,
   305,
   323,
@@ -1902,7 +1902,7 @@
   },
   {
    "w": "中国",
-   "n": 407
+   "n": 408
   },
   {
    "w": "观众",
