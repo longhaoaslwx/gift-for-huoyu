@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-26 05:27:36",
+ "generated_at": "2026-12-27 04:17:28",
  "uid": 2094031249,
  "name": "火羽ひのめ",
  "avatar": "assets/images/avatar.png",
  "avatar2x": "assets/images/avatar@2x.png",
- "total": 2230,
- "with_time": 2230,
+ "total": 2231,
+ "with_time": 2231,
  "with_images": 91,
  "total_images": 146,
  "videos": 124,
- "total_chars": 183718,
+ "total_chars": 183798,
  "avg_chars": 82,
  "translated": 2163,
  "first": 1612165290,
  "first_str": "2021-02-01",
- "last": 1798215275,
- "last_str": "2026-12-26",
- "span_days": 2155,
+ "last": 1798301377,
+ "last_str": "2026-12-27",
+ "span_days": 2156,
  "years": [
   {
    "y": 2021,
@@ -70,13 +70,13 @@
   },
   {
    "y": 2026,
-   "n": 348,
-   "chars": 25606,
-   "like": 362911,
+   "n": 349,
+   "chars": 25686,
+   "like": 364882,
    "imgs": 2,
    "videos": 0,
    "first": 1767282497,
-   "last": 1798215275
+   "last": 1798301377
   }
  ],
  "months": [
@@ -1811,7 +1811,7 @@
    "m": 11,
    "n": 31,
    "chars": 2310,
-   "like": 103312,
+   "like": 103315,
    "imgs": 0,
    "videos": 0,
    "first": 1793462818,
@@ -1834,30 +1834,30 @@
    "ym": "2026-12",
    "y": 2026,
    "m": 12,
-   "n": 25,
-   "chars": 1849,
-   "like": 52292,
+   "n": 26,
+   "chars": 1929,
+   "like": 54260,
    "imgs": 0,
    "videos": 0,
    "first": 1796054874,
-   "last": 1798215275,
-   "mood": 0.5811,
+   "last": 1798301377,
+   "mood": 0.5787,
    "mood_d": {
     "pos": 4.0,
     "neg": -2.0,
     "epos": 0.0,
     "eneg": 0.0,
-    "bang": 26,
-    "score": 1.99,
-    "n": 25,
-    "chars": 1773,
-    "conf": 0.75
+    "bang": 27,
+    "score": 1.9,
+    "n": 26,
+    "chars": 1850,
+    "conf": 0.76
    },
-   "mood01": 0.1631
+   "mood01": 0.1616
   }
  ],
  "hours": [
-  278,
+  279,
   20,
   16,
   2,
@@ -1889,7 +1889,7 @@
   308,
   326,
   307,
-  321
+  322
  ],
  "top_words": [
   {
