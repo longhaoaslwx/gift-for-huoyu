@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-27 04:17:28",
+ "generated_at": "2026-12-28 04:54:00",
  "uid": 2094031249,
  "name": "火羽ひのめ",
  "avatar": "assets/images/avatar.png",
  "avatar2x": "assets/images/avatar@2x.png",
- "total": 2231,
- "with_time": 2231,
+ "total": 2232,
+ "with_time": 2232,
  "with_images": 91,
  "total_images": 146,
  "videos": 124,
- "total_chars": 183798,
+ "total_chars": 183897,
  "avg_chars": 82,
  "translated": 2163,
  "first": 1612165290,
  "first_str": "2021-02-01",
- "last": 1798301377,
- "last_str": "2026-12-27",
- "span_days": 2156,
+ "last": 1798387781,
+ "last_str": "2026-12-28",
+ "span_days": 2157,
  "years": [
   {
    "y": 2021,
@@ -70,13 +70,13 @@
   },
   {
    "y": 2026,
-   "n": 349,
-   "chars": 25686,
-   "like": 364882,
+   "n": 350,
+   "chars": 25785,
+   "like": 366734,
    "imgs": 2,
    "videos": 0,
    "first": 1767282497,
-   "last": 1798301377
+   "last": 1798387781
   }
  ],
  "months": [
@@ -1761,7 +1761,7 @@
    "m": 9,
    "n": 29,
    "chars": 2251,
-   "like": 12521,
+   "like": 12522,
    "imgs": 0,
    "videos": 0,
    "first": 1788192556,
@@ -1811,7 +1811,7 @@
    "m": 11,
    "n": 31,
    "chars": 2310,
-   "like": 103315,
+   "like": 103333,
    "imgs": 0,
    "videos": 0,
    "first": 1793462818,
@@ -1834,30 +1834,30 @@
    "ym": "2026-12",
    "y": 2026,
    "m": 12,
-   "n": 26,
-   "chars": 1929,
-   "like": 54260,
+   "n": 27,
+   "chars": 2028,
+   "like": 56093,
    "imgs": 0,
    "videos": 0,
    "first": 1796054874,
-   "last": 1798301377,
-   "mood": 0.5787,
+   "last": 1798387781,
+   "mood": 0.576,
    "mood_d": {
     "pos": 4.0,
     "neg": -2.0,
     "epos": 0.0,
     "eneg": 0.0,
-    "bang": 27,
-    "score": 1.9,
-    "n": 26,
-    "chars": 1850,
+    "bang": 28,
+    "score": 1.81,
+    "n": 27,
+    "chars": 1946,
     "conf": 0.76
    },
-   "mood01": 0.1616
+   "mood01": 0.1599
   }
  ],
  "hours": [
-  279,
+  280,
   20,
   16,
   2,
@@ -1883,7 +1883,7 @@
   291
  ],
  "weekdays": [
-  322,
+  323,
   325,
   321,
   308,
@@ -1898,11 +1898,11 @@
   },
   {
    "w": "日本",
-   "n": 420
+   "n": 421
   },
   {
    "w": "中国",
-   "n": 410
+   "n": 411
   },
   {
    "w": "观众",
